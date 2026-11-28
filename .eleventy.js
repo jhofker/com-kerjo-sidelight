@@ -10,11 +10,8 @@ module.exports = function(eleventyConfig) {
   // compress and combine js files
   eleventyConfig.addFilter('jsmin', function(code) {
     const Terser = require('terser');
-    let minified = Terser.minify(code);
-    if (minified.error) {
-      console.log('Terser error: ', minified.error);
-      return code;
-    }
+    // minify() is async in Terser 5; minify_sync() throws on error
+    const minified = Terser.minify_sync(code);
     if (env === 'dev') {
       return code;
     }
