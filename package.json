@@ -23,7 +23,7 @@
     "postcss-import": "^16.0.1",
     "postcss-mixins": "^9.0.4",
     "postcss-simple-vars": "^7.0.1",
-    "terser": "^5.28.1"
+    "terser": "^5.51.3"
   },
   "dependencies": {
     "tinycolor2": "^1.6.0"
