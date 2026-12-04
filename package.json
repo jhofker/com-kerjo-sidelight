@@ -13,7 +13,7 @@
     "eleventy:watch": "eleventy --watch"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.1",
+    "@11ty/eleventy": "^3.1.8",
     "autoprefixer": "^10.4.17",
     "cross-env": "^7.0.3",
     "cssnano": "^6.0.5",
@@ -21,7 +21,7 @@
     "postcss-color-mix": "^1.1.0",
     "postcss-comment": "^2.0.0",
     "postcss-import": "^16.0.1",
-    "postcss-mixins": "^9.0.4",
+    "postcss-mixins": "^12.1.2",
     "postcss-simple-vars": "^7.0.1",
     "terser": "^5.51.3"
   },
